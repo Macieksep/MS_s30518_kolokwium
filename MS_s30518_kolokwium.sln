@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MS_s30518_kolokwium", "MS_s30518_kolokwium\MS_s30518_kolokwium.csproj", "{5A4C003A-2968-4E5A-BF7F-39B1F4603300}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A4C003A-2968-4E5A-BF7F-39B1F4603300}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A4C003A-2968-4E5A-BF7F-39B1F4603300}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A4C003A-2968-4E5A-BF7F-39B1F4603300}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A4C003A-2968-4E5A-BF7F-39B1F4603300}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
